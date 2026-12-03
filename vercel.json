@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/login",
+      "destination": "/login.html"
+    },
+    {
       "source": "/api/:path*",
       "destination": "https://auditoria-back-0vrv.onrender.com/api/:path*"
     },
